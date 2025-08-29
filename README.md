@@ -49,6 +49,10 @@ The branch sales distribution bar chart provides a comparison across different W
 The line chart showing average rating trends by year tracks how customer satisfaction has evolved over time. While ratings dipped after 2019, they later stabilized, suggesting that customer service strategies or store operations improved in response to challenges.
 The line chart on sales quantity by time of day uncovers shopping patterns throughout the day. Sales activity typically peaks in the afternoon and evening, while mornings are comparatively quieter. These insights can guide staffing decisions, store scheduling, and targeted promotional campaigns.
 
+<img width="1287" height="724" alt="image" src="https://github.com/user-attachments/assets/7b1b97af-6716-4545-ad4d-6fd63949757a" />
+
+
+
 # Outcomes
 
 The analysis generated several actionable insights for Walmart’s retail operations:
